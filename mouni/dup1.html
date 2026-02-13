@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>StyleSense</title>
+<style>
+body { font-family: Arial; text-align: center; background: #f2f2f2; }
+.container { margin-top: 50px; }
+select, button { padding: 10px; margin: 10px; }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+
+</select>
+
+
+<button onclick="suggestOutfit()">Get Suggestion</button>
+
+<p id="result"></p>
+</div>
+
+<script>
+function suggestOutfit() {
+let occasion = document.getElementById("occasion").value;
+let weather = document.getElementById("weather").value;
+let suggestion = "";
+
+if (occasion === "Wedding") {
+  suggestion = "Traditional Wear with elegant accessories.";
+} 
+else if (occasion === "College") {
+  suggestion = "Casual jeans with trendy top.";
+} 
+else {
+  suggestion = "Stylish party wear with matching footwear.";
+}
+
+if (weather === "Winter") {
+  suggestion += " Add a stylish jacket.";
+}
+
+document.getElementById("result").innerText = suggestion;
+}
+</script>
+
+</body>
+</html>
